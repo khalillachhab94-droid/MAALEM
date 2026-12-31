@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="M3alem">
+  <rect width="512" height="512" rx="108" fill="#1D4ED8"/>
+  <path d="M128 364V186c0-10 8-18 18-18h28c7 0 13 4 16 10l66 116 66-116c3-6 9-10 16-10h28c10 0 18 8 18 18v178c0 10-8 18-18 18h-22c-10 0-18-8-18-18V260l-52 88c-4 7-11 11-18 11h0c-7 0-14-4-18-11l-52-88v104c0 10-8 18-18 18h-22c-10 0-18-8-18-18z" fill="#FFFFFF"/>
+  <rect x="220" y="112" width="72" height="24" rx="12" fill="#93C5FD"/>
+</svg>
